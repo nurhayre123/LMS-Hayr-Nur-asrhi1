@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Programming Fundamentals LMS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#2563eb;
+--secondary:#1e40af;
+--success:#22c55e;
+--warning:#f59e0b;
+--bg:#f1f5f9;
+--card:#ffffff;
+--text:#0f172a;
+--sidebar:#0f172a;
+--shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.dark{
+--bg:#020617;
+--card:#0f172a;
+--text:#f8fafc;
+--sidebar:#000814;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+transition:.3s;
+}
+
+.container{
+display:flex;
+min-height:100vh;
+}
+
+.sidebar{
+width:280px;
+background:var(--sidebar);
+color:white;
+padding:25px;
+position:fixed;
+height:100vh;
+overflow-y:auto;
+}
+
+.logo{
+text-align:center;
+margin-bottom:30px;
+}
+
+.logo h1{
+font-size:1.4rem;
+color:#60a5fa;
+}
+
+.logo p{
+opacity:.7;
+font-size:.85rem;
+}
+
+.nav-btn{
+width:100%;
+padding:14px;
+margin-bottom:10px;
+background:#1e293b;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:12px;
+text-align:left;
+transition:.3s;
+}
+
+.nav-btn:hover{
+background:var(--primary);
+transform:translateX(5px);
+}
+
+.main{
+margin-left:280px;
+padding:30px;
+width:100%;
+}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#4f46e5);
+padding:50px;
+border-radius:25px;
+color:white;
+}
+
+.dashboard{ <img src="picture.jpg" alt="Profile Picture" class="logo-img">
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:25px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:20px;
+box-shadow:var(--shadow);
+}
+
+.section{
+margin-top:25px;
+background:var(--card);
+padding:30px;
+border-radius:20px;
+box-shadow:var(--shadow);
+}
+
+.module{
+padding:20px;
+border-radius:15px;
+background:#eff6ff;
+border-left:5px solid var(--primary);
+margin-bottom:15px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.6;
+}
+
+.theme-btn{
+background:#f8fafc;
+border:none;
+padding:12px 18px;
+border-radius:12px;
+cursor:pointer;
+font-weight:600;
+}
+.logo-img{
+width:80px;
+height:80px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+border:3px solid #2563eb;
+}
+
+.creator-name{
+margin-top:10px;
+font-size:12px;
+color:#94a3b8;
+text-align:center;
+}
+.highlight{
+color:#ffffff;
+background:#2563eb;
+padding:4px 10px;
+border-radius:20px;
+font-weight:600;
+display:inline-block;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<div class="logo">
+
+    <img src="picture.jpg" alt="Profile Picture" class="logo-img">
+
+    <h1>Programming LMS</h1>
+    <p>Fundamentals of Programming</p>
+
+   <div class="creator-name">
+    Created by: <span class="highlight">Professor Nur-Asrhi J. Hayre</span>
+</div>
+</div>
+
+<button class="nav-btn" onclick="scrollToSection('home')">🏠 Dashboard</button>
+<button class="nav-btn" onclick="scrollToSection('overview')">📖 Course Overview</button>
+<button class="nav-btn" onclick="scrollToSection('objectives')">🎯 Learning Objectives</button>
+<button class="nav-btn" onclick="openModule('module1.html')">📘 Module 1</button>
+<button class="nav-btn" onclick="openModule('module2.html')">📘 Module 2</button>
+<button class="nav-btn" onclick="openModule('module3.html')">📘 Module 3</button>
+<button class="nav-btn" onclick="openModule('module4.html')">📘 Module 4</button>
+<button class="nav-btn" onclick="openModule('module5.html')">📘 Module 5</button>
+<button class="nav-btn" onclick="openModule('module6.html')">📘 Module 6</button>
+<button class="nav-btn" onclick="openModule('module7.html')">📘 Module 7</button>
+<button class="nav-btn" onclick="openModule('module8.html')">📘 Module 8</button>
+<br>
+<button class="theme-btn" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<section id="home" class="section">
+<div class="hero">
+<h1>Fundamentals of Programming</h1>
+<p>
+Welcome to your interactive learning journey.
+Learn how programmers think, solve problems, and create software using algorithms, variables, loops, and functions.
+</p>
+</div>
+</section>
+
+<section id="overview" class="section">
+<h2>Course Overview</h2>
+<p>
+Programming is the process of creating instructions that tell computers how to perform tasks.
+</p>
+</section>
+
+<section id="objectives" class="section">
+<h2>Learning Objectives</h2>
+<ul>
+<li>Analyze problems logically</li>
+<li>Create algorithms</li>
+<li>Use variables</li>
+<li>Build programs</li>
+</ul>
+</section>
+
+<section id="modules" class="section">
+<h2>Course Modules</h2>
+
+<div class="module">Module 1: Introduction to Programming</div>
+<div class="module">Module 2: Problem Solving & Algorithms</div>
+<div class="module">Module 3: Pseudocode & Flowcharts</div>
+<div class="module">Module 4: Variables & Data Types</div>
+<div class="module">Module 5: Operators</div>
+<div class="module">Module 6: Conditional Statements</div>
+<div class="module">Module 7: Loops</div>
+<div class="module">Module 8: Functions</div>
+</section>
+
+<!-- FULL ORIGINAL LESSON CONTENT RESTORED -->
+
+<section id="module1" class="section">
+<h2>Module 1: Introduction to Programming</h2>
+<p>
+Programming is the process of giving instructions to a computer to solve problems.
+Computers follow exact instructions step by step.
+</p>
+
+<div class="card">
+<strong>Key Idea:</strong> Programming = Logic + Instructions + Problem Solving
+</div>
+
+<h3>Example</h3>
+<pre>
+1. Wake up
+2. Brush teeth
+3. Eat breakfast
+4. Go to school
+</pre>
+
+<h3>Activity</h3>
+<p>Write steps for making coffee like a program.</p>
+</section>
+
+<section id="module2" class="section">
+<h2>Module 2: Problem Solving & Algorithms</h2>
+<p>An algorithm is a step-by-step solution to a problem.</p>
+
+<div class="card">
+Start → Input → Process → Output
+</div>
+
+<h3>Activity</h3>
+<p>Create an algorithm to compute area of a rectangle.</p>
+</section>
+
+<section id="module3" class="section">
+<h2>Module 3: Pseudocode & Flowcharts</h2>
+<p>Pseudocode is writing logic in simple English.</p>
+
+<div class="card">
+IF score >= 75 THEN PASS
+</div>
+
+<h3>Activity</h3>
+<p>Draw a flowchart for a login system.</p>
+</section>
+
+<section id="module4" class="section">
+<h2>Module 4: Variables & Data Types</h2>
+
+<div class="card">
+name = "Juan"<br>
+age = 18
+</div>
+
+<p>Variables store data values.</p>
+</section>
+
+<section id="module5" class="section">
+<h2>Module 5: Operators</h2>
+<div class="card">+ - * /</div>
+</section>
+
+<section id="module6" class="section">
+<h2>Module 6: Conditionals</h2>
+<div class="card">IF score >= 75 → PASS</div>
+</section>
+
+<section id="module7" class="section">
+<h2>Module 7: Loops</h2>
+<div class="card">for / while loops</div>
+</section>
+
+<section id="module8" class="section">
+<h2>Module 8: Functions</h2>
+<div class="card">function greet()</div>
+</section>
+
+<footer>
+Programming Fundamentals LMS
+</footer>
+
+</div>
+</div>
+
+<script>
+
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+function toggleTheme(){
+document.body.classList.toggle("dark");
+}
+
+function openModule(page){
+    window.location.href = page;
+}
+</script>
+
+
+
+</body>
+</html>
